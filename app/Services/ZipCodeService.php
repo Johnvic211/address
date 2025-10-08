@@ -284,6 +284,14 @@ class ZipCodeService
             ->limit($limit)
             ->get()
             ->map(function ($item) {
+                $full_address = $item->city . ', ' . $item->province_name . ', ' . $item->region_name . ', ' . $item->zip_code;
+
+                if ($item->province_name == 'METRO MANILA') {
+                    $full_address = $item->city . ', ' . $item->province_name . ', ' . $item->zip_code;
+                }
+
+                $short_address = $item->city . ', ' . $item->province_name;
+
                 return [
                     'zip_code' => $item->zip_code,
                     'city' => trim($item->city),
@@ -291,8 +299,8 @@ class ZipCodeService
                     'province_name' => $item->province_name,
                     'region_id' => $item->region_id,
                     'region_name' => $item->region_name,
-                    'short_address' => $item->city . ', ' . $item->province_name,
-                    'full_address' => $item->city . ', ' . $item->province_name . ', ' . $item->region_name . ', ' . $item->zip_code,
+                    'short_address' => $short_address,
+                    'full_address' => $full_address,
                 ];
             });
 
