@@ -1,0 +1,46 @@
+.timeline {
+    position: relative;
+    margin: 20px auto;
+    padding: 20px 0;
+    max-width: 700px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 2px;
+    height: 100%;
+    background: #ddd;
+}
+
+.timeline-item {
+    display: flex;
+    position: relative;
+    margin-bottom: 25px;
+    padding-left: 50px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 1.5px;
+    left: 13px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #4CAF50;
+}
+
+.timeline-item h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.timeline-item p {
+    margin: 2px 0;
+    font-size: 14px;
+    color: #555;
+}

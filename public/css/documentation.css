@@ -1,0 +1,244 @@
+hr {
+    border-color: var(--gray-1);
+    opacity: 1;
+}
+
+strong,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+    font-family: "Poppins", sans-serif;
+}
+
+.documentation-header {
+    display: flex;
+    justify-content: center;
+    height: 365px;
+    width: 100%;
+}
+
+#mobile-links-documentation {
+    display: none;
+}
+
+@media (max-width: 991px) {
+    .documentation-header {
+        height: auto;
+    }
+
+    .documentation-header img {
+        width: 90%;
+    }
+
+    #mobile-links-documentation {
+        display: block;
+    }
+}
+
+.title {
+    border-bottom: 6px solid var(--green-1);
+    padding: 0;
+}
+
+.documentation-header img {
+    height: 100%;
+
+}
+
+.table-of-contents {
+    position: sticky;
+    margin-top: 1rem;
+    top: 8rem;
+    height: auto;
+    overflow-y: auto;
+    list-style: none;
+    padding: 0;
+}
+
+.sub-toc {
+    list-style: none;
+}
+
+.table-of-contents>li>a,
+.sub-toc>li>a {
+    display: block;
+    margin-block: 3px;
+    border-bottom: 1px solid transparent;
+    transition: 0.1s all ease;
+}
+
+.table-of-contents>li>a:hover,
+.sub-toc>li>a:hover {
+    border-bottom: 1px solid var(--green-1)
+}
+
+.table-of-contents>li>a.active {
+    font-weight: bold;
+    border-bottom: 1px solid var(--green-1);
+}
+
+#introduction,
+#frameworks-and-libraries,
+#tools-and-extensions,
+#server-maintenance,
+#basic-pcsetup,
+#coding-standards,
+#styling,
+#components,
+#utility-javascript-functions {
+    scroll-margin-top: 5rem;
+}
+
+#quotations-sub,
+#files-sub,
+#standard-sub,
+#blade-sub,
+#watchguard-sub1,
+#watchguard-sub2,
+#watchguard-sub3,
+#watchguard-sub4,
+#trouble_shoot-sub1,
+#trouble_shoot-sub2,
+#trouble_shoot-sub3,
+#trouble_shoot-sub4,
+#server-sub1,
+#server-sub2,
+#server-sub3,
+#server-sub4,
+#pcsetup-sub1,
+#pcsetup-sub2,
+#pcsetup-sub3,
+#pcsetup-sub4 {
+    scroll-margin-top: 6rem;
+}
+
+.docs-content {
+    font-size: 15px;
+}
+
+.docs-content h2 {
+    border-bottom: 1px solid var(--gray-1);
+    color: var(--green-1);
+    font-weight: 600
+}
+
+.docs-content h3 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.docs-content h4 {
+    font-size: 18px;
+}
+
+span.code-md {
+    background-color: var(--green-1);
+    color: var(--white-1);
+    opacity: 0.7;
+    font-family: monospace;
+}
+
+
+/* Watchguard */
+.watchguard-image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.watchguard-image-container img {
+    display: block;
+}
+
+.watchguard-steady-green {
+    position: absolute;
+    top: 26%;
+    /* Adjust this value to align with the black light */
+    left: 21%;
+    /* Adjust this value to align with the black light */
+    transform: translate(-50%, -50%);
+    width: 10px;
+    /* Size of the blinking dot */
+    height: 10px;
+    background-color: green;
+    border-radius: 50%;
+}
+
+.watchguard-steady-red {
+    position: absolute;
+    top: 45%;
+    /* Adjust this value to align with the black light */
+    left: 21%;
+    /* Adjust this value to align with the black light */
+    transform: translate(-50%, -50%);
+    width: 10px;
+    /* Size of the blinking dot */
+    height: 10px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.watchguard-blinker-green {
+    position: absolute;
+    top: 45%;
+    /* Adjust this value to align with the black light */
+    left: 21%;
+    /* Adjust this value to align with the black light */
+    transform: translate(-50%, -50%);
+    width: 10px;
+    /* Size of the blinking dot */
+    height: 10px;
+    background-color: green;
+    border-radius: 50%;
+    animation: blink .5s infinite;
+}
+
+.watchguard-blinker-red {
+    position: absolute;
+    top: 45%;
+    /* Adjust this value to align with the black light */
+    left: 21%;
+    /* Adjust this value to align with the black light */
+    transform: translate(-50%, -50%);
+    width: 10px;
+    /* Size of the blinking dot */
+    height: 10px;
+    background-color: red;
+    border-radius: 50%;
+    animation: blink 1s infinite;
+}
+
+.watchguard-blinker-yellow {
+    position: absolute;
+    top: 64%;
+    /* Adjust this value to align with the black light */
+    left: 21%;
+    /* Adjust this value to align with the black light */
+    transform: translate(-50%, -50%);
+    width: 10px;
+    /* Size of the blinking dot */
+    height: 10px;
+    background-color: yellow;
+    border-radius: 50%;
+    animation: blink 2s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}

@@ -1,0 +1,133 @@
+/* TODO: IMPLEMENT THESE STYLES FOR OTHER PAGES */
+
+/* START */
+
+.container {
+    max-width: 1200px;
+}
+
+.card-header {
+    font-size: 1rem;
+}
+
+label.form-label,
+label.form-check-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 12px;
+}
+
+.form-control-sm,
+.form-select-sm {
+    font-size: 0.75rem;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--gray-2);
+}
+
+.form-check-input {
+    height: 0.9em;
+    width: 0.9em;
+}
+
+.btn-sm {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+}
+
+.select2-container--default .select2-selection--single {
+    height: calc(1.8rem + 2px);
+    font-size: 0.75rem;
+    border-radius: 0.2rem;
+    line-height: 18px;
+    padding: 0;
+}
+
+.select2-results__option.select2-results__option--selectable,
+.select2-container--default .select2-selection--single {
+    font-size: 0.75rem;
+    line-height: 18px;
+}
+
+.select2-container--default
+    .select2-selection--single
+    .select2-selection__arrow {
+    height: 100%;
+    top: -50% !important;
+    right: 4px;
+    transform: translateY(25%) !important;
+}
+
+.select2-container .select2-selection--single {
+    height: 28px !important;
+    border-color: var(--gray-2) !important;
+}
+.select2-container .select2-selection--single.border.border-primary {
+    border-color: var(--blue-3) !important;
+}
+.select2-container .select2-selection--single.border.border-warning {
+    border-color: var(--yellow-1) !important;
+}
+
+/* END */
+
+.page-divider-big {
+    margin-block: 0 0.5rem;
+    border: none;
+    border-radius: 10px;
+    height: 4px;
+    background-color: #14592d;
+    opacity: 1;
+}
+
+.nav-tabs .nav-link.active {
+    font-weight: bold; /* Makes the active tab bold */
+}
+
+.floating-btns {
+    position: sticky;
+    bottom: 10px;
+    z-index: 10;
+}
+.floating-btns > div {
+    background-color: var(--gray-1);
+    padding: 6px 8px;
+    border-radius: 6px;
+    box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 0px 0px 6px 1px rgba(0, 0, 0, 0.75);
+}
+
+.change-parent {
+    border: 1px solid var(--gray-1);
+    padding: 1rem;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.from-to-container {
+    display: flex;
+    align-items: center;
+    width: 75%;
+    gap: 1rem;
+}
+
+.change-parent p {
+    margin-bottom: 0;
+}
+
+#reinstatement-changes p {
+    font-size: 14px;
+}
+
+.badge-edit {
+    background-color: white;
+    color: #ff8300;
+    border: 2px solid #ff8300;
+}
+.badge-print {
+    color: var(--yellow-1);
+    border: 2px solid var(--yellow-1);
+}

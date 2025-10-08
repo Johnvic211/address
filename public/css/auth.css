@@ -1,0 +1,121 @@
+body {
+    width: 100%;
+    height: 100vh;
+    background: url(../../img/home/Eternal/banner-3-1.jpg) top center no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+@media (max-width: 991.98px) {
+    body {
+        background-position: center center;
+    }
+}
+
+@media (max-width: 992px) {
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .col-lg-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-top: 120px;
+    }
+
+    .sub-item {
+        margin: auto auto 5px auto;
+        max-width: 200px;
+    }
+}
+
+section {
+    padding-top: 40px;
+    overflow: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "poppins", sans-serif;
+}
+
+/*--------------------------------------------------------------
+  # Disable aos animation delay on mobile devices
+  --------------------------------------------------------------*/
+@media screen and (max-width: 768px) {
+    [data-aos-delay] {
+        transition-delay: 0 !important;
+    }
+}
+
+.custom-width {
+    width: 100%;
+  }
+
+  @media (min-width: 992px) {
+    /* Large screens (≥ 992px) */
+    .custom-width {
+      width: 75%;
+    }
+  }
+
+
+/*--------------------------------------------------------------
+  # Hero Section
+  --------------------------------------------------------------*/
+  .hero {
+    width: 100%;
+    height: 100vh;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 48px;
+    font-weight: 700;
+    color: #14592d;
+}
+
+.hero h2 {
+    color: #444444;
+    margin: 15px 0 0 0;
+    font-size: 26px;
+}
+
+.hero .hero-img {
+    text-align: right;
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        background-attachment: fixed;
+    }
+}
+
+@media (max-width: 991px) {
+    .hero {
+        height: auto;
+        padding: 120px 0 60px 0;
+    }
+    .hero .hero-img {
+        text-align: center;
+        margin-top: 80px;
+    }
+    .hero .hero-img img {
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+    .hero h2 {
+        font-size: 24px;
+    }
+    .hero .hero-img img {
+        width: 100%;
+    }
+}

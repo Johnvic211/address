@@ -1,0 +1,81 @@
+/* ===== Clock Design ===== */
+
+.clock-date-con {
+    width: 10%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.date {
+    font-size: 35px;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 1.5px;
+}
+
+.datetime {
+    color: #14592D;
+}
+
+.time {
+    font-style: 60px;
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 3px;
+}
+
+.time span.period {
+    font-size: 35px;
+    font-weight: 350;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+    padding: 0 5px;
+}
+
+#current-time {
+    color: #14592D;
+}
+/* ======= */
+
+/* ======= Form Floating for DTR ======= */
+
+.img-fluid {
+    width: 175px;
+    height: 150px;
+    margin-left: 15%;
+    border-radius: 2%;
+}
+
+/* ============= Over Time Design ================= */
+.ot-row{
+    font-size: 20px;
+    font-weight: 600px;
+    color: #14592D;
+}
+
+.overtimecard {
+    margin-top: 12%;
+    margin-bottom: -1000px;
+    margin-left: 4%;
+    font-size: 20px;
+    font-weight: 600px;
+    color: 14592D;
+}
+
+.otcalendar{
+    float: right;
+    font-size: 25px;
+    font-weight: 420;
+}
+/* ================================================ */
+
+#days_container {
+    max-height: 192px;
+    overflow-y: auto;
+    width: auto;
+}

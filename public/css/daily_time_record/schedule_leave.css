@@ -1,0 +1,144 @@
+ /* Custom CSS to enlarge the datepicker */
+ .datepicker {
+    font-size: 1.5rem;
+    width: 100%;
+    background-color: white;
+}
+.datepicker .datepicker-days {
+    width: 100%;
+}
+.datepicker table {
+    font-size: 1.25rem; /* Larger text inside the datepicker */
+    width: 100%; /* Wider datepicker table */
+}
+
+.datepicker-switch {
+    font-size: 24px !important;
+}
+
+
+.day, .datepicker-switch, .month {
+    font-size: 1.7em;
+}
+
+tbody {
+    height: 340px;
+}
+
+.active.day, .month.active, .month.focused.day {
+    border: 3px solid #14592D !important;
+    background: none !important;
+    color: black !important;
+}
+
+.holiday.day {
+    border: 3px solid red !important;
+    background: none !important;
+    color: black !important;
+}
+
+.filed.day {
+    border: 3px solid #0d6efd !important;
+    background: none !important;
+    color: black !important;
+}
+
+.box {
+    width: 20px;
+    height: 20px;
+    margin-bottom: -3px;
+    display: inline-block;
+}
+
+.red {
+    border: 3px solid red; /* Example color */
+}
+
+.primary {
+    border: 3px solid #0d6efd;
+}
+
+.box.active {
+    border: 3px solid #14592D;
+}
+
+
+/* Styling for the bulleted list of selected dates */
+#selectedDatesList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center items horizontally */
+    align-items: center; /* Center items vertically */
+    padding: 0;
+    margin: 0 auto; /* Center the container itself, if needed */
+    list-style: none; /* Remove default list styling */
+    gap: 1rem; /* Add space between items */
+    font-weight: bold;
+}
+
+
+#selectedDatesList li {
+    flex: 1 0 30%; /* Take up about a third of the width */
+    max-width: 30%; /* Ensure it does not exceed a third */
+    padding: 0.5rem; /* Add inner padding for spacing */
+    font-size: 1.2rem;
+    box-sizing: border-box; /* Include padding in dimensions */
+    background-color: #f8f9fa; /* Light gray background for contrast */
+    border: 1px solid #dee2e6; /* Subtle border for separation */
+    border-radius: 5px; /* Rounded corners */
+    text-align: center; /* Center text in each item */
+    color: #495057; /* Slightly muted text color for readability */
+}
+
+/* Hover effect for list items */
+#selectedDatesList li:hover {
+    cursor: pointer; /* Indicate interactivity */
+    transform: scale(1.05); /* Subtle scaling effect */
+    transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+    #selectedDatesList li {
+        flex: 1 0 45%; /* For tablets, reduce to two columns */
+        max-width: 45%;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    #selectedDatesList li {
+        flex: 1 0 100%; /* For small screens, stack items in one column */
+        max-width: 100%;
+        font-size: 1rem;
+    }
+}
+
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.calendar-header label {
+    margin: 0 10px;
+}
+
+.circle-btn {
+    width: 40px;  /* Adjust the size as needed */
+    height: 40px; /* Adjust the size as needed */
+    border: none; /* Remove border */
+    border-radius: 50%; /* Make it circular */
+    font-size: 20px; /* Adjust font size */
+    transition: background-color 0.3s ease; /* Smooth transition for hover */
+}
+
+.circle-btn:hover {
+    background-color: #e2e6ea; /* Change background color on hover */
+}
+
+
+.toastui-calendar-popup-button.toastui-calendar-popup-confirm {
+    background:#14592D;
+}
+

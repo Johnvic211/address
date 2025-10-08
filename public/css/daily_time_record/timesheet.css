@@ -1,0 +1,22 @@
+strong {
+    font-family: "Times New Roman", serif;
+}
+
+.calendar-container {
+    position: absolute;
+    left: 0;
+    top: 40px;
+    z-index: 10;
+}
+
+#calendar-body {
+    opacity: 0;
+    transform: translateY(-10px); /* Starts slightly below */
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* Define the fade-up effect */
+.fade-up {
+    opacity: 1 !important;
+    transform: translateY(0) !important; /* Reset position */
+}
