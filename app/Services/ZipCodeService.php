@@ -278,6 +278,8 @@ class ZipCodeService
             ->leftJoin('province', 'zip_code.province_id', '=', 'province.province_id')
             ->where(function ($query) use ($searchTerm) {
                 $query->where('zip_code.city', 'LIKE', $searchTerm)
+                    ->orWhere('zip_code.zip_code', 'LIKE', $searchTerm)
+                    ->orWhere('zip_code.parent_code', 'LIKE', $searchTerm)
                     ->orWhere('province.province_name', 'LIKE', $searchTerm)
                     ->orWhere('region.region_name', 'LIKE', $searchTerm);
             })
@@ -302,7 +304,9 @@ class ZipCodeService
                     'short_address' => $short_address,
                     'full_address' => $full_address,
                 ];
-            });
+            })
+            ->unique('zip_code')
+            ->values();
 
         return $results->take($limit);
     }
